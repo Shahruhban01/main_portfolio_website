@@ -1,0 +1,7 @@
+<nav>
+    {{#if isLoggedIn }}
+        <button onclick="location.href='/logout'">Logout</button>
+    {{else}}
+        <button onclick="location.href='/login'">Login</button>
+    {{/if}}
+</nav>

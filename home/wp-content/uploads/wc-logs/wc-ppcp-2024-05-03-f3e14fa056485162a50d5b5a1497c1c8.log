@@ -1,0 +1,750 @@
+2024-05-03T03:47:19+00:00 ERROR API error: Array
+(
+    [url] => https://api-m.paypal.com/v2/checkout/orders
+    [method] => POST
+    [http_status] => 422
+    [request] => PaymentPlugins\PayPalSDK\Order Object
+(
+    [_values:protected] => Array
+        (
+            [intent] => CAPTURE
+            [payer] => PaymentPlugins\PayPalSDK\Payer Object
+                (
+                    [_values:protected] => Array
+                        (
+                            [name] => PaymentPlugins\PayPalSDK\Name Object
+                                (
+                                    [_values:protected] => Array
+                                        (
+                                            [given_name] => 
+                                            [surname] => 
+                                        )
+
+                                    [mappings:protected] => Array
+                                        (
+                                        )
+
+                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                )
+
+                            [email_address] => ruhwish@gmail.com
+                        )
+
+                    [mappings:protected] => Array
+                        (
+                        )
+
+                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                )
+
+            [purchase_units] => PaymentPlugins\PayPalSDK\Collection Object
+                (
+                    [_values:protected] => Array
+                        (
+                            [0] => PaymentPlugins\PayPalSDK\PurchaseUnit Object
+                                (
+                                    [_values:protected] => Array
+                                        (
+                                            [amount] => PaymentPlugins\PayPalSDK\Amount Object
+                                                (
+                                                    [_values:protected] => Array
+                                                        (
+                                                            [value] => 100.00
+                                                            [currency_code] => INR
+                                                            [breakdown] => PaymentPlugins\PayPalSDK\Breakdown Object
+                                                                (
+                                                                    [_values:protected] => Array
+                                                                        (
+                                                                            [item_total] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [currency_code] => INR
+                                                                                            [value] => 100.00
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [shipping] => PaymentPlugins\PayPalSDK\Amount Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [currency_code] => INR
+                                                                                            [value] => 0
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [tax_total] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [value] => 0.00
+                                                                                            [currency_code] => INR
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [discount] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [value] => 0.00
+                                                                                            [currency_code] => INR
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [handling] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [currency_code] => INR
+                                                                                            [value] => 0.00
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                        )
+
+                                                                    [mappings:protected] => Array
+                                                                        (
+                                                                        )
+
+                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                )
+
+                                                        )
+
+                                                    [mappings:protected] => Array
+                                                        (
+                                                        )
+
+                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                )
+
+                                            [items] => PaymentPlugins\PayPalSDK\Collection Object
+                                                (
+                                                    [_values:protected] => Array
+                                                        (
+                                                            [0] => PaymentPlugins\PayPalSDK\Item Object
+                                                                (
+                                                                    [_values:protected] => Array
+                                                                        (
+                                                                            [name] => The Complete 2024 Web Development Bootcamp
+                                                                            [quantity] => 1
+                                                                            [unit_amount] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [currency_code] => INR
+                                                                                            [value] => 100.00
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [sku] => 51
+                                                                            [description] => Product ID: 51
+                                                                        )
+
+                                                                    [mappings:protected] => Array
+                                                                        (
+                                                                        )
+
+                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                )
+
+                                                        )
+
+                                                    [mappings:protected] => Array
+                                                        (
+                                                        )
+
+                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                )
+
+                                        )
+
+                                    [mappings:protected] => Array
+                                        (
+                                        )
+
+                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                )
+
+                        )
+
+                    [mappings:protected] => Array
+                        (
+                        )
+
+                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                )
+
+            [application_context] => PaymentPlugins\PayPalSDK\OrderApplicationContext Object
+                (
+                    [_values:protected] => Array
+                        (
+                            [shipping_preference] => NO_SHIPPING
+                            [return_url] => https://developerruhban.com/home/wc-api/ppcp_checkout_return/?_checkoutnonce=c9085d178d
+                            [cancel_url] => https://developerruhban.com/home/checkout/
+                            [brand_name] => Developer Ruhban
+                        )
+
+                    [mappings:protected] => Array
+                        (
+                        )
+
+                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                )
+
+        )
+
+    [mappings:protected] => Array
+        (
+        )
+
+    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+)
+
+    [error] => Array
+        (
+            [name] => UNPROCESSABLE_ENTITY
+            [details] => Array
+                (
+                    [0] => Array
+                        (
+                            [field] => /purchase_units/@reference_id=='default'/payee
+                            [location] => body
+                            [issue] => PAYEE_ACCOUNT_RESTRICTED
+                            [description] => The merchant account is restricted.
+                        )
+
+                )
+
+            [message] => The requested action could not be performed, semantically incorrect, or failed business validation.
+            [debug_id] => f216c3915f72f
+            [links] => Array
+                (
+                    [0] => Array
+                        (
+                            [href] => https://developer.paypal.com/docs/api/orders/v2/#error-PAYEE_ACCOUNT_RESTRICTED
+                            [rel] => information_link
+                            [method] => GET
+                        )
+
+                )
+
+        )
+
+)
+2024-05-03T03:47:19+00:00 ERROR Error creating PayPal order. Msg: The merchant account is restricted. Params: Array
+(
+    [intent] => CAPTURE
+    [payer] => Array
+        (
+            [name] => Array
+                (
+                    [given_name] => 
+                    [surname] => 
+                )
+
+            [email_address] => ruhwish@gmail.com
+        )
+
+    [purchase_units] => Array
+        (
+            [0] => Array
+                (
+                    [amount] => Array
+                        (
+                            [value] => 100.00
+                            [currency_code] => INR
+                            [breakdown] => Array
+                                (
+                                    [item_total] => Array
+                                        (
+                                            [currency_code] => INR
+                                            [value] => 100.00
+                                        )
+
+                                    [shipping] => Array
+                                        (
+                                            [currency_code] => INR
+                                            [value] => 0
+                                        )
+
+                                    [tax_total] => Array
+                                        (
+                                            [value] => 0.00
+                                            [currency_code] => INR
+                                        )
+
+                                    [discount] => Array
+                                        (
+                                            [value] => 0.00
+                                            [currency_code] => INR
+                                        )
+
+                                    [handling] => Array
+                                        (
+                                            [currency_code] => INR
+                                            [value] => 0.00
+                                        )
+
+                                )
+
+                        )
+
+                    [items] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [name] => The Complete 2024 Web Development Bootcamp
+                                    [quantity] => 1
+                                    [unit_amount] => Array
+                                        (
+                                            [currency_code] => INR
+                                            [value] => 100.00
+                                        )
+
+                                    [sku] => 51
+                                    [description] => Product ID: 51
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [application_context] => Array
+        (
+            [shipping_preference] => NO_SHIPPING
+            [return_url] => https://developerruhban.com/home/wc-api/ppcp_checkout_return/?_checkoutnonce=c9085d178d
+            [cancel_url] => https://developerruhban.com/home/checkout/
+            [brand_name] => Developer Ruhban
+        )
+
+)
+2024-05-03T03:47:25+00:00 ERROR API error: Array
+(
+    [url] => https://api-m.paypal.com/v2/checkout/orders
+    [method] => POST
+    [http_status] => 422
+    [request] => PaymentPlugins\PayPalSDK\Order Object
+(
+    [_values:protected] => Array
+        (
+            [intent] => CAPTURE
+            [payer] => PaymentPlugins\PayPalSDK\Payer Object
+                (
+                    [_values:protected] => Array
+                        (
+                            [name] => PaymentPlugins\PayPalSDK\Name Object
+                                (
+                                    [_values:protected] => Array
+                                        (
+                                            [given_name] => 
+                                            [surname] => 
+                                        )
+
+                                    [mappings:protected] => Array
+                                        (
+                                        )
+
+                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                )
+
+                            [email_address] => ruhwish@gmail.com
+                        )
+
+                    [mappings:protected] => Array
+                        (
+                        )
+
+                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                )
+
+            [purchase_units] => PaymentPlugins\PayPalSDK\Collection Object
+                (
+                    [_values:protected] => Array
+                        (
+                            [0] => PaymentPlugins\PayPalSDK\PurchaseUnit Object
+                                (
+                                    [_values:protected] => Array
+                                        (
+                                            [amount] => PaymentPlugins\PayPalSDK\Amount Object
+                                                (
+                                                    [_values:protected] => Array
+                                                        (
+                                                            [value] => 100.00
+                                                            [currency_code] => INR
+                                                            [breakdown] => PaymentPlugins\PayPalSDK\Breakdown Object
+                                                                (
+                                                                    [_values:protected] => Array
+                                                                        (
+                                                                            [item_total] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [currency_code] => INR
+                                                                                            [value] => 100.00
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [shipping] => PaymentPlugins\PayPalSDK\Amount Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [currency_code] => INR
+                                                                                            [value] => 0
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [tax_total] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [value] => 0.00
+                                                                                            [currency_code] => INR
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [discount] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [value] => 0.00
+                                                                                            [currency_code] => INR
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [handling] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [currency_code] => INR
+                                                                                            [value] => 0.00
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                        )
+
+                                                                    [mappings:protected] => Array
+                                                                        (
+                                                                        )
+
+                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                )
+
+                                                        )
+
+                                                    [mappings:protected] => Array
+                                                        (
+                                                        )
+
+                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                )
+
+                                            [items] => PaymentPlugins\PayPalSDK\Collection Object
+                                                (
+                                                    [_values:protected] => Array
+                                                        (
+                                                            [0] => PaymentPlugins\PayPalSDK\Item Object
+                                                                (
+                                                                    [_values:protected] => Array
+                                                                        (
+                                                                            [name] => The Complete 2024 Web Development Bootcamp
+                                                                            [quantity] => 1
+                                                                            [unit_amount] => PaymentPlugins\PayPalSDK\Money Object
+                                                                                (
+                                                                                    [_values:protected] => Array
+                                                                                        (
+                                                                                            [currency_code] => INR
+                                                                                            [value] => 100.00
+                                                                                        )
+
+                                                                                    [mappings:protected] => Array
+                                                                                        (
+                                                                                        )
+
+                                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                                )
+
+                                                                            [sku] => 51
+                                                                            [description] => Product ID: 51
+                                                                        )
+
+                                                                    [mappings:protected] => Array
+                                                                        (
+                                                                        )
+
+                                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                                )
+
+                                                        )
+
+                                                    [mappings:protected] => Array
+                                                        (
+                                                        )
+
+                                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                                )
+
+                                        )
+
+                                    [mappings:protected] => Array
+                                        (
+                                        )
+
+                                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                )
+
+                        )
+
+                    [mappings:protected] => Array
+                        (
+                        )
+
+                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                )
+
+            [application_context] => PaymentPlugins\PayPalSDK\OrderApplicationContext Object
+                (
+                    [_values:protected] => Array
+                        (
+                            [shipping_preference] => NO_SHIPPING
+                            [return_url] => https://developerruhban.com/home/wc-api/ppcp_checkout_return/?_checkoutnonce=c9085d178d
+                            [cancel_url] => https://developerruhban.com/home/checkout/
+                            [brand_name] => Developer Ruhban
+                        )
+
+                    [mappings:protected] => Array
+                        (
+                        )
+
+                    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                )
+
+        )
+
+    [mappings:protected] => Array
+        (
+        )
+
+    [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+    [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+)
+
+    [error] => Array
+        (
+            [name] => UNPROCESSABLE_ENTITY
+            [details] => Array
+                (
+                    [0] => Array
+                        (
+                            [field] => /purchase_units/@reference_id=='default'/payee
+                            [location] => body
+                            [issue] => PAYEE_ACCOUNT_RESTRICTED
+                            [description] => The merchant account is restricted.
+                        )
+
+                )
+
+            [message] => The requested action could not be performed, semantically incorrect, or failed business validation.
+            [debug_id] => f6fa770d0c718
+            [links] => Array
+                (
+                    [0] => Array
+                        (
+                            [href] => https://developer.paypal.com/docs/api/orders/v2/#error-PAYEE_ACCOUNT_RESTRICTED
+                            [rel] => information_link
+                            [method] => GET
+                        )
+
+                )
+
+        )
+
+)
+2024-05-03T03:47:25+00:00 ERROR Error creating PayPal order. Msg: The merchant account is restricted. Params: Array
+(
+    [intent] => CAPTURE
+    [payer] => Array
+        (
+            [name] => Array
+                (
+                    [given_name] => 
+                    [surname] => 
+                )
+
+            [email_address] => ruhwish@gmail.com
+        )
+
+    [purchase_units] => Array
+        (
+            [0] => Array
+                (
+                    [amount] => Array
+                        (
+                            [value] => 100.00
+                            [currency_code] => INR
+                            [breakdown] => Array
+                                (
+                                    [item_total] => Array
+                                        (
+                                            [currency_code] => INR
+                                            [value] => 100.00
+                                        )
+
+                                    [shipping] => Array
+                                        (
+                                            [currency_code] => INR
+                                            [value] => 0
+                                        )
+
+                                    [tax_total] => Array
+                                        (
+                                            [value] => 0.00
+                                            [currency_code] => INR
+                                        )
+
+                                    [discount] => Array
+                                        (
+                                            [value] => 0.00
+                                            [currency_code] => INR
+                                        )
+
+                                    [handling] => Array
+                                        (
+                                            [currency_code] => INR
+                                            [value] => 0.00
+                                        )
+
+                                )
+
+                        )
+
+                    [items] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [name] => The Complete 2024 Web Development Bootcamp
+                                    [quantity] => 1
+                                    [unit_amount] => Array
+                                        (
+                                            [currency_code] => INR
+                                            [value] => 100.00
+                                        )
+
+                                    [sku] => 51
+                                    [description] => Product ID: 51
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [application_context] => Array
+        (
+            [shipping_preference] => NO_SHIPPING
+            [return_url] => https://developerruhban.com/home/wc-api/ppcp_checkout_return/?_checkoutnonce=c9085d178d
+            [cancel_url] => https://developerruhban.com/home/checkout/
+            [brand_name] => Developer Ruhban
+        )
+
+)
