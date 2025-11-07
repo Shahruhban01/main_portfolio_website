@@ -189,7 +189,7 @@ body {
     background-color: #000 !important;
     background-color: var(--bg) !important;
     color: var(--color) !important;
-    background: url(/Background.png) fixed;
+    background: url(../Background.png) fixed;
     padding: 0;
     margin: 0;
     opacity: 0
@@ -452,7 +452,7 @@ object {
     clear: both;
     padding-bottom: 20px;
     margin-bottom: 20px;
-    background: url(/_nuxt/img/a1d9d98.png) 0 100% repeat-x
+    background: url(_nuxt/img/a1d9d98.png) 0 100% repeat-x
 }
 
 .under {
@@ -835,7 +835,7 @@ pre[class*=language-] {
 
 #side #nav ul .works-nav span[data-v-0d783040] {
     height: 24px;
-    background: url(/_nuxt/img/6fd9e0c.svg) no-repeat
+    background: url(_nuxt/img/6fd9e0c.svg) no-repeat
 }
 
 #side #nav ul .blog-nav span[data-v-0d783040] {
@@ -850,7 +850,7 @@ pre[class*=language-] {
 
 #side #nav ul .honors-nav span[data-v-0d783040] {
     height: 24px;
-    background: url(/_nuxt/img/c3ebdb4.svg) no-repeat
+    background: url(_nuxt/img/c3ebdb4.svg) no-repeat
 }
 
 @media only screen and (max-width: 880px) {
@@ -937,7 +937,7 @@ pre[class*=language-] {
         bottom: 0;
         left: 0;
         right: 0;
-        background: url(/_nuxt/img/f2a57b2.png) repeat
+        background: url(_nuxt/img/f2a57b2.png) repeat
     }
 
     #secondary_nav>ul[data-v-0d783040] {
@@ -1213,7 +1213,7 @@ pre[class*=language-] {
     float: left;
     padding-top: 40px;
     margin-top: 10px;
-    background: url(/_nuxt/img/a1d9d98.png) 0 0 repeat-x
+    background: url(_nuxt/img/a1d9d98.png) 0 0 repeat-x
 }
 
 #blog_posts .post .post_left[data-v-5cfcf35b] {
@@ -1325,22 +1325,22 @@ a[data-v-5cfcf35b]:hover {
 }
 
 #social .facebook a {
-    background: url(/_nuxt/img/f440a01.png) 0 0 no-repeat;
+    background: url(../_nuxt/img/f440a01.png) 0 0 no-repeat;
     background-size: 32px 32px
 }
 
 #social .twitter a {
-    background: url(/_nuxt/img/b4ba379.png) 0 0 no-repeat;
+    background: url(../_nuxt/img/b4ba379.png) 0 0 no-repeat;
     background-size: 32px 32px
 }
 
 #social .linkedin a {
-    background: url(/_nuxt/img/d28aa2c.png) 0 0 no-repeat;
+    background: url(../_nuxt/img/d28aa2c.png) 0 0 no-repeat;
     background-size: 32px 32px
 }
 
 #social .github a {
-    background: url(/_nuxt/img/1c9834a.png) 0 0 no-repeat;
+    background: url(../_nuxt/img/1c9834a.png) 0 0 no-repeat;
     background-size: 32px 32px
 }
 

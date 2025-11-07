@@ -1,0 +1,10 @@
+{
+    "site_name": "Portfolio",
+    "site_description": "Personal Portfolio Website",
+    "site_email": "admin@portfolio.com",
+    "maintenance_mode": false,
+    "items_per_page": 10,
+    "allow_registration": false,
+    "enable_comments": false,
+    "timezone": "UTC"
+}

@@ -104,7 +104,7 @@ body {
     background-color: #000!important;
     background-color: var(--bg)!important;
     color: var(--color)!important;
-    background: url(/Background.png) fixed;
+    background: url(Background.png) fixed;
     padding: 0;
     margin: 0;
     opacity: 0
@@ -334,7 +334,7 @@ embed,iframe,object {
     clear: both;
     padding-bottom: 20px;
     margin-bottom: 20px;
-    background: url(../_nuxt/img/a1d9d98.png) 0 100% repeat-x
+    background: url(.._nuxt/img/a1d9d98.png) 0 100% repeat-x
 }
 
 .under {
@@ -671,7 +671,7 @@ pre[class*=language-] {
 
 #side #nav ul .works-nav span[data-v-0d783040] {
     height: 24px;
-    background: url(../_nuxt/img/6fd9e0c.svg) no-repeat
+    background: url(.._nuxt/img/6fd9e0c.svg) no-repeat
 }
 
 #side #nav ul .blog-nav span[data-v-0d783040] {
@@ -686,7 +686,7 @@ pre[class*=language-] {
 
 #side #nav ul .honors-nav span[data-v-0d783040] {
     height: 24px;
-    background: url(../_nuxt/img/c3ebdb4.svg) no-repeat
+    background: url(.._nuxt/img/c3ebdb4.svg) no-repeat
 }
 
 @media only screen and (max-width: 880px) {
@@ -772,7 +772,7 @@ pre[class*=language-] {
         bottom: 0;
         left: 0;
         right: 0;
-        background: url(../_nuxt/img/f2a57b2.png) repeat
+        background: url(.._nuxt/img/f2a57b2.png) repeat
     }
 
     #secondary_nav>ul[data-v-0d783040] {

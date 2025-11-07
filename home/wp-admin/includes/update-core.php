@@ -732,7 +732,7 @@ $_old_files = array(
 	'wp-admin/js/bookmarklet.min.js',
 	'wp-admin/js/press-this.js',
 	'wp-admin/js/press-this.min.js',
-	'wp-includes/js/mediaelement/background.png',
+	'wp-includes/js/mediaelementBackground.png',
 	'wp-includes/js/mediaelement/bigplay.png',
 	'wp-includes/js/mediaelement/bigplay.svg',
 	'wp-includes/js/mediaelement/controls.png',
